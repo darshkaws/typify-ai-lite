@@ -1,0 +1,19 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Misc
+instance/
+.pytest_cache/
+nohup.out
+.DS_Store
+.vscode/
+.idea/
+

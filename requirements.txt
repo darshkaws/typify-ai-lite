@@ -1,0 +1,13 @@
+discord.py
+flask
+requests
+mysql-connector-python
+openai
+numpy
+scipy
+nltk
+python-dotenv
+authlib
+celery
+redis
+markdown2
